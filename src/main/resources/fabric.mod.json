@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "id": "totemstack",
+    "version": "${version}",
+    "name": "Totem Stack",
+    "description": "Totems of undying stack to 16.",
+    "authors": [
+        "Jahus"
+    ],
+    "contact": {
+        "homepage": "https://mc.jahus.net/projects",
+        "sources": "https://github.com/DarthJahus/minecraft-totem-stack",
+        "issues": "https://github.com/DarthJahus/minecraft-totem-stack/issues"
+    },
+    "license": "Apache-2.0",
+    "icon": "assets/totemstack/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "net.jahus.totemstack.TotemStack"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=0.19.5",
+        "minecraft": ">=26.3 <=26.4",
+        "java": ">=25",
+        "fabric-api": "*"
+    }
+}
