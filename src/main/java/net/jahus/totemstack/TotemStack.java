@@ -10,7 +10,7 @@ import org.slf4j.LoggerFactory;
 
 @Mod(TotemStack.MOD_ID)
 public class TotemStack {
-	static int TOTEM_MAX_STACK_SIZE = 16;
+	public static int TOTEM_MAX_STACK_SIZE = 16;
 
 	public static final String MOD_ID = "totemstack";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
